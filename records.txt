@@ -1,0 +1,6 @@
+Daniel|20|Computer Science
+Bob|21|Mechanical Engineering
+Carlos|22|Mathematics
+Diana|19|Biology
+Eve|23|Economics
+Frank|24|Physics
